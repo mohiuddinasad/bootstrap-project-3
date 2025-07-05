@@ -1,0 +1,351 @@
+@media (max-width: 992px) {
+    .offcanvas {
+        width: 80%;
+        max-width: 330px;
+    }
+
+    #nav {
+        padding: 15px 0 !important;
+        top: 0;
+    }
+
+    /***** mobile_footer *****/
+    #mobile_footer {
+        z-index: 10;
+        display: none;
+    }
+
+    #mobile_footer .row {
+        justify-content: space-between;
+    }
+
+    /***** End mobile_footer *****/
+
+    /***** banner *****/
+
+    #banner .row .col-xl-6 .link_btn a:last-child {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    #banner .row .text {
+        text-align: center;
+        justify-content: center;
+    }
+
+    #banner .row .col-xl-6 h4 {
+        font-size: 40px;
+    }
+
+    #banner .row .col-xl-6 .follow_icon span {
+        white-space: nowrap;
+    }
+
+    #banner .row .col-xl-6 .follow_icon ul {
+        padding: 0 0 0 16px !important;
+    }
+
+    #banner .row .col-xl-6 .follow_icon ul li a {
+        margin: 0 6px !important;
+    }
+
+    #banner .row .col-xl-6 .follow_icon div {
+        display: block;
+    }
+
+    #banner .row .order-1 {
+        margin-bottom: 20px;
+    }
+
+    #banner .mouse {
+        display: none;
+    }
+
+    /***** End banner *****/
+    #about .row .order-2 .img {
+        transform: rotate(90deg) !important;
+    }
+
+    #about .row .col-xl-6 .element {
+        display: none;
+    }
+
+    /***** skils *****/
+    #skils .row .col-lg-4 {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    /***** End skils *****/
+    /***** branding *****/
+    #branding {
+        padding: 50px 0;
+    }
+
+    #branding .container {
+        padding-top: 20px;
+    }
+
+    #branding .row {
+        justify-content: center;
+    }
+
+    #branding .row .contain {
+        padding: 0 10px;
+    }
+
+    /***** End branding *****/
+    #design {
+        margin: 0 15px;
+    }
+
+    #design .container {
+        padding: 0 30px;
+    }
+
+    #design .container .main_content h4 {
+        text-align: left;
+        font-size: 35px;
+    }
+
+    #design .container .main_content p {
+        text-align: left;
+    }
+
+    #design .container .main_content .last {
+        text-align: right;
+        justify-content: center;
+        white-space: nowrap;
+    }
+
+    #design .container .main_content .last .col-6 {
+        margin: 0;
+    }
+
+    #design .card .icon_parent .text {
+        padding-left: 20px;
+        margin: 0;
+    }
+
+    /***** experience *****/
+    #experience .row {
+        padding-left: 30px;
+        position: relative;
+    }
+
+    #experience .row::before {
+        content: '';
+        position: absolute;
+        width: 2px;
+        height: 100%;
+        border-right: 2px dashed #7a7a7a;
+        top: 0px;
+        left: 20px;
+    }
+
+    #experience .row .line_1::before {
+        top: -20px;
+        left: -25px;
+    }
+
+    #experience .row .line_1::after {
+        top: -15px;
+        left: -20px;
+    }
+
+    #experience .row .line_1 .line_2 {
+        display: none;
+    }
+
+    /***** End experience *****/
+    /***** skill *****/
+    #skill .contain h4 {
+        font-weight: 700;
+        font-size: 24px;
+    }
+
+    #skill .contain p {
+        font-weight: 400;
+        font-size: 15px;
+    }
+
+    #skill .progress_bar .nav-pills .nav-link {
+        padding: 10px 40px;
+    }
+
+    #skill .progress_bar {
+        padding: 30px 10px;
+    }
+
+    /***** End skill *****/
+
+    /***** service *****/
+    #service {
+        padding: 50px 17px;
+    }
+
+    #service .contain h4 {
+        font-size: 24px;
+        text-align: left;
+    }
+
+    #service .contain p {
+        font-size: 13px;
+        text-align: left;
+    }
+
+    #service .row .card {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    /***** End service *****/
+    #value {
+        padding: 19px 20px;
+    }
+
+    #value .title h4 {
+        font-size: 24px;
+    }
+
+    #value .title p {
+        font-size: 13px;
+    }
+
+    #value .row .text p {
+        font-size: 15px;
+    }
+
+    /***** blog *****/
+    #blog .head h4 {
+        font-size: 26px;
+        text-align: left;
+    }
+
+    #blog .post .row .contain span {
+        font-size: 10px;
+    }
+
+    #blog .post .row .contain span .child {
+        font-size: 14px;
+        margin-left: 5px;
+    }
+
+    #blog .post .row .contain p {
+        font-size: 13px;
+    }
+
+    #blog .post .row .contain a {
+        font-size: 12px;
+    }
+
+    #blog .one {
+        margin-bottom: 0;
+    }
+
+    #blog .post .row {
+        margin-bottom: 27px;
+    }
+
+    /***** End blog *****/
+
+    /***** subscribe *****/
+    #subscribe {
+        padding: 0 10px;
+    }
+
+    #subscribe .container {
+        padding: 15px;
+    }
+
+    #subscribe .row .input {
+        width: 60%;
+    }
+
+    #subscribe .row .input input {
+        width: 100%;
+    }
+
+    /***** End subscribe *****/
+
+    /***** footer *****/
+    #footer .one .contain h4 {
+        font-size: 18px;
+        margin-top: 40px;
+    }
+
+    #footer .one .contain p {
+        font-size: 13px;
+    }
+
+    #footer .one .button a {
+        margin-top: 31px;
+    }
+
+    /***** End footer *****/
+
+    /***** poster *****/
+    #poster .container {
+        padding: 50px 10px;
+    }
+
+    #poster .container h4 {
+        font-size: 28px;
+    }
+
+    #poster .container p {
+        font-size: 12px;
+    }
+
+    #poster .container p img {
+        display: none;
+    }
+
+    /***** End poster *****/
+
+    /***** information *****/
+    #information .details .first {
+        font-size: 13px;
+        margin-top: 17px;
+        /* margin-bottom: 10px; */
+    }
+
+    #information .details .info span p {
+        font-size: 13px;
+    }
+
+    #information .details .info span h4 {
+        font-size: 13px;
+        margin: 0;
+    }
+
+    #information .details .info span a {
+        font-size: 13px;
+    }
+
+    #information .details .info span {
+        white-space: nowrap;
+    }
+
+    #information .details .row {
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    /***** End information *****/
+
+    /***** education *****/
+    #education .row .experience h2 , #education .row .education h2{
+        font-size: 30px;
+        margin-top: 20px;   
+        margin-bottom: 10px;     
+    }
+    /***** End education *****/
+
+
+
+
+
+
+
+}
